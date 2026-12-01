@@ -1,4 +1,4 @@
-In today's fast paced world, new technologies keep emerging every day, and machine learning is the foundation many of them are built on. That's what drives me to learn as much as I can, from how algorithms work under the hood to the new technologies being built on top of them, and I'm excited for every bit of it. I enjoy building things from scratch and testing ideas carefully to see what actually works.<h1 align="center">Aishvarya M</h1>
+<h1 align="center">Aishvarya M</h1>
 
 <p align="center">
   Integrated M.Sc. Theoretical Computer Science<br>
