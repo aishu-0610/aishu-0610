@@ -19,6 +19,7 @@ In today's fast paced world, new technologies keep emerging every day, and machi
 | [**ImageSort**](https://github.com/aishu-0610/ImageSort) | Image retrieval and clustering with HSV histograms and K Means | Precision@10 **0.727** |
 | [**Privacy Policy Analyzer**](https://github.com/aishu-0610/privacy_policy_analyser) | Multi label NLP classifier for 12 data practices, with explainable predictions | Micro F1 **0.749** |
 | [**Credit Risk Assessment**](https://github.com/aishu-0610/Credit-Risk-Assessment) | Tuned XGBoost with calibration and SHAP explanations | ROC AUC **0.947** |
+| [**Competitive Paging Analysis**](https://github.com/aishu-0610/competitive-paging-analysis) | Page replacement in C: O(1) LRU, heap based OPT, randomized marking vs theoretical bounds | OPT **266×** faster |
 
 ### 🎓 Workshops
 
